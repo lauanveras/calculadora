@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main">
+        <div id="calc">
+            <table>
+                <tr>
+                    <td colspan="4" id="teste">
+                        <input type="text" id="display" disabled>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <button onclick="limpar()" class="numeros" class="main-buttons">C</button>
+                    </td>
+                    <td>
+                        <button onclick="add('(')" class="numeros" class="main-buttons">(</button>
+                    </td>
+                    <td>
+                        <button onclick="add(')')" class="numeros" class="main-buttons">)</button>
+                    </td>
+                    <td>
+                        <button onclick="add('*')" class="operadores" class="main-buttons">x</button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <button onclick="add(7)" class="numeros" class="main-buttons">7</button>
+                    </td>
+                    <td>
+                        <button onclick="add(8)" class="numeros" class="main-buttons">8</button>
+                    </td>
+                    <td>
+                        <button onclick="add(9)" class="numeros" class="main-buttons">9</button>
+                    </td>
+                    <td>
+                            <button onclick="add('/')" class="operadores" class="main-buttons">/</button>
+                        </td>
+                    
+                </tr>
+                    <tr>
+                        <td>
+                            <button onclick="add(4)" class="numeros" class="main-buttons">4</button>
+                        </td>
+                        <td>
+                            <button onclick="add(5)" class="numeros" class="main-buttons">5</button>
+                        </td>
+                        <td>
+                            <button onclick="add(6)" class="numeros" class="main-buttons">6</button>
+                        </td>
+                        <td>
+                            <button onclick="add('+')" class="operadores" class="main-buttons">+</button>
+                        </td>
+                        
+                    </tr>
+                    <tr>
+                        <td>
+                            <button onclick="add(1)" class="numeros" class="main-buttons">1</button>
+                        </td>
+                        <td>
+                            <button onclick="add(2)" class="numeros" class="main-buttons">2</button>
+                        </td>
+                        <td>
+                            <button onclick="add(3)" class="numeros" class="main-buttons">3</button>
+                        </td>
+                        <td>
+                            <button onclick="add('-')" class="operadores" class="main-buttons">-</button>
+                        </td>
+                        
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <button onclick="add(0)" class="numeros" class="main-buttons">0</button>
+                        </td>
+                        <td>
+                            <button onclick="add('.')" class="numeros" class="main-buttons">.</button>
+                        </td>
+                        <td>
+                            <button onclick="calcular()" class="igual" class="main-buttons">=</button>
+                        </td>
+
+                    </tr>
+                </table>
+            </div> 
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
